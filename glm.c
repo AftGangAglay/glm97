@@ -7,7 +7,7 @@
  */
 
 /* includes */
-#include "examples/samples/shadow/glm.h"
+#include <glm/glm.h>
 
 #define ASYS_FORCE_STD_INCLUDE
 #include <asys/system.h>
